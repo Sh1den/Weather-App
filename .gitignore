@@ -1,0 +1,22 @@
+# Build directories
+build/
+out/
+cmake-build-*/
+
+# Qt Creator / IDE files
+.qtcreator/
+.qtc_clangd/
+*.user
+*.user.*
+*.autosave
+CMakeLists.txt.user*
+CMakeUserPresets.json
+.vscode/
+.idea/
+
+# Secrets / local env
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
